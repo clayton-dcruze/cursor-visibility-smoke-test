@@ -1,0 +1,1 @@
+# cursor-visibility-smoke-test
